@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tests/
+reports/
+screenshots/
+uploads/
+.env
+*.log
+*.py[cod]
+*.exe
+*.dll
+*.sys
+*.apk
